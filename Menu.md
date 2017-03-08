@@ -1,4 +1,4 @@
-![Logo](master/resources/readme/logo.png)
+![Logo](https://raw.githubusercontent.com/ennerperez/teaching-skills/master/resources/readme/logo.png)
 # COMPETENCIAS DOCENTES
 ## Contenido
 
