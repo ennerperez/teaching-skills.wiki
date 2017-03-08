@@ -1,4 +1,4 @@
-![Logo](../resources/readme/logo.png)
+![Logo](resources/readme/logo.png)
 # COMPETENCIAS DOCENTES
 ## Contenido
 

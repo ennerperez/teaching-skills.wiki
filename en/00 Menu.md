@@ -1,4 +1,4 @@
-![Logo](../resources/readme/logo.png)
+![Logo](resources/readme/logo.png)
 # DIGITAL TEACHING SKILLS
 *This section still WIP*
 
