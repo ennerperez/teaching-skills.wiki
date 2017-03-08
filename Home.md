@@ -1,9 +1,6 @@
-![logo](https://github.com/ennerperez/teaching-skills/blob/master/teachingskills.droid/Resources/drawable/Logo.png?raw=true)
-# COMPETENCIAS DOCENTES
-## Manual de uso
+![Logo](../resources/readme/logo.png)
 
-- [Inicio](Inicio)
-- [Principal](Principal)
-- [Evaluación](Evaluacion)
-- [Resultados](Resultados)
-- [Salir](Salir)
+# Digital Teaching Skills
+
+- [English](en)
+- [Spanish](es)
