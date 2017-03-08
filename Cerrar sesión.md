@@ -1,5 +1,3 @@
-## Cerrar sesión
-
 Si lo desea puede cerrar su sesión para realizar la evaluación de otra persona, o simplemente ocultar sus resultados. 
 
 ![](images/summary_001_es.jpg)

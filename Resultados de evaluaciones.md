@@ -1,5 +1,3 @@
-## Resultado de evaluaciones
-
 En cualquier momento puede consultar los resultados de evaluaciones anteriores, desde la pantalla principal, en la opción [Resumen].
 
 ![](images/summary_001_es.jpg)

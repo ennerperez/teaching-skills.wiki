@@ -1,5 +1,3 @@
-## Inicio
-
 Para comenzar a utilizar la aplicación es importante identificarse como usuario para así almacenar su progreso.
 
 ![](images/login_001_es.jpg)

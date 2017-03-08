@@ -1,5 +1,3 @@
-## Principal
-
 En esta pantalla podrá acceder a las diferentes competencias que la aplicación le ayudará a evaluar.
 
 ![](images/main_001_es.jpg)
